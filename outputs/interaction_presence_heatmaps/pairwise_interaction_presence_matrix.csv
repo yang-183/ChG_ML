@@ -1,0 +1,8 @@
+﻿,Ge-Se,S-Se,Ge-Sb,As-Ge,Ge-S,Ge-Te,As-Se,Ga-Ge,Se-Te,As-S,Ge-Tl
+Density,0,1,0,0,0,0,0,0,1,1,0
+Tg,1,1,1,1,1,1,1,1,1,0,0
+Hardness,1,0,1,1,1,1,0,1,0,0,1
+CTE,1,1,1,1,1,0,0,1,0,1,0
+n,1,1,1,0,1,0,1,0,0,1,0
+Young's Modulus,1,1,1,1,0,1,1,1,1,0,1
+Shear Modulus,1,1,1,1,0,1,1,0,0,0,1

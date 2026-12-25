@@ -1,0 +1,170 @@
+{
+  "candidate_grid": {
+    "minimum_component": 0.02,
+    "rows_per_family": 1176,
+    "step": 0.02
+  },
+  "code": {
+    "candidate_formulation_screening_ntg/candidate_domain.py": "ae544f5bb8137a73d90fac6edbbe18d777fc086f8e31219f28565a47d423fe68",
+    "candidate_formulation_screening_ntg/generate_candidate_snapshots.py": "a23f280bcd54cc5caa592c0d10189cfc2109358e566ba6b5b7911c8fd498d5da",
+    "candidate_formulation_screening_ntg/screening_settings.py": "119b9210218f78cc513a5ddb416fc9ea3cd6dd3d7668d8c94176eed85b8776fa",
+    "environment.yml": "fb769643a023467318306f99e904bf0b2b31e88cca5d93116bf4e1fd5ea1787b"
+  },
+  "families": [
+    "As-Se-Tl",
+    "As-Ge-Se",
+    "Ge-S-Se",
+    "As-Ge-S"
+  ],
+  "family_property_metadata": {
+    "As-Ge-S": {
+      "RefractiveIndex": {
+        "binary_support_compositions": 22,
+        "hull_vertex_count": 5,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.11379804078106442,
+        "selected_training_rows": 35,
+        "ternary_support_compositions": 13,
+        "unique_support_compositions": 35
+      },
+      "Tg": {
+        "binary_support_compositions": 130,
+        "hull_vertex_count": 7,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.06876019697416785,
+        "selected_training_rows": 245,
+        "ternary_support_compositions": 114,
+        "unique_support_compositions": 244
+      }
+    },
+    "As-Ge-Se": {
+      "RefractiveIndex": {
+        "binary_support_compositions": 22,
+        "hull_vertex_count": 4,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.17814899555585234,
+        "selected_training_rows": 27,
+        "ternary_support_compositions": 5,
+        "unique_support_compositions": 27
+      },
+      "Tg": {
+        "binary_support_compositions": 147,
+        "hull_vertex_count": 6,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.06305205205446877,
+        "selected_training_rows": 297,
+        "ternary_support_compositions": 150,
+        "unique_support_compositions": 297
+      }
+    },
+    "As-Se-Tl": {
+      "RefractiveIndex": {
+        "binary_support_compositions": 8,
+        "hull_vertex_count": 5,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.1589782140004602,
+        "selected_training_rows": 42,
+        "ternary_support_compositions": 34,
+        "unique_support_compositions": 42
+      },
+      "Tg": {
+        "binary_support_compositions": 72,
+        "hull_vertex_count": 5,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.08459338640545411,
+        "selected_training_rows": 195,
+        "ternary_support_compositions": 123,
+        "unique_support_compositions": 195
+      }
+    },
+    "Ge-S-Se": {
+      "RefractiveIndex": {
+        "binary_support_compositions": 28,
+        "hull_vertex_count": 6,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.24876826370263208,
+        "selected_training_rows": 47,
+        "ternary_support_compositions": 19,
+        "unique_support_compositions": 47
+      },
+      "Tg": {
+        "binary_support_compositions": 176,
+        "hull_vertex_count": 6,
+        "knn_k": 5,
+        "knn_percentile": 0.95,
+        "knn_threshold": 0.11092456324271656,
+        "selected_training_rows": 221,
+        "ternary_support_compositions": 45,
+        "unique_support_compositions": 221
+      }
+    }
+  },
+  "hull": {
+    "coordinate_system": "first_two_parent_family_atomic_fractions",
+    "membership_tolerance": 1e-10,
+    "rank_tolerance": 1e-12
+  },
+  "knn": {
+    "distance": "euclidean_raw_atomic_fraction",
+    "k": 5,
+    "percentile": 0.95,
+    "quantile_method": "linear"
+  },
+  "method": "strict_ternary_ntg_candidate_snapshot",
+  "properties": [
+    "RefractiveIndex",
+    "Tg"
+  ],
+  "snapshots": {
+    "As-Ge-S": {
+      "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_As-Ge-S.csv",
+      "sha256": "48940e1c515d5fe7f8d8f1ee3d89709dcb5161e76e2974097d957d76dbbfa4a4"
+    },
+    "As-Ge-Se": {
+      "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_As-Ge-Se.csv",
+      "sha256": "7e4eed6aac20c5607c205b396300d1e4f29dc1d328a06b94a5a6bfd43cdab907"
+    },
+    "As-Se-Tl": {
+      "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_As-Se-Tl.csv",
+      "sha256": "7e6e179fc5abdc4e528604cc4bcda4264c0cdffe80fed7e859954dd70913507b"
+    },
+    "Ge-S-Se": {
+      "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_Ge-S-Se.csv",
+      "sha256": "68acd022b1be9e482dd4bbe485ad2a467bc5c10476d6e7692ab13878749c2ed7"
+    }
+  },
+  "sources": {
+    "RefractiveIndex": {
+      "model": {
+        "path": "outputs/RefractiveIndex/models/RefractiveIndex_model.json",
+        "sha256": "4abc39a2064d979ff9286e5da9453c5a98166fbbba2b052faca6b9dbfd32b0ee"
+      },
+      "train": {
+        "path": "data/processed/RefractiveIndex/train.csv",
+        "sha256": "9a26b0b644a9ff413bc533bdd449cb660b50c09fbf0275a57ab58680d8963ba2"
+      }
+    },
+    "Tg": {
+      "model": {
+        "path": "outputs/Tg/models/Tg_model.json",
+        "sha256": "88a7997b4d150b3d066f4a9a4a66203b44de98fa8c553aeeff1616aa90ad4ef4"
+      },
+      "train": {
+        "path": "data/processed/Tg/train.csv",
+        "sha256": "146214d6c7a84a98174b9b61e3b6ae822c2ba158464d7eab2f095f48fc7e56f0"
+      }
+    }
+  },
+  "training_support": {
+    "composition_grouping_decimals": 3,
+    "scope": "binary_and_ternary_train_compositions_within_parent_family",
+    "zero_tolerance": 1e-12
+  }
+}

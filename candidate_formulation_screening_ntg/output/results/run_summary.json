@@ -1,0 +1,132 @@
+{
+  "candidate_domain_rule": "inside_n_knn_and_n_composition_hull_and_Tg_knn_and_Tg_composition_hull",
+  "candidate_grid": {
+    "minimum_component_atomic_fraction": 0.02,
+    "step_atomic_fraction": 0.02,
+    "strict_ternary": true
+  },
+  "candidate_source": {
+    "manifest": {
+      "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/generation_manifest.json",
+      "sha256": "a41fd3dfb8796528d556ad23f673f4a616cb499d4a9416d349fb22b788235ea3"
+    },
+    "method": "strict_ternary_ntg_candidate_snapshot",
+    "snapshots": {
+      "As-Ge-S": {
+        "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_As-Ge-S.csv",
+        "sha256": "48940e1c515d5fe7f8d8f1ee3d89709dcb5161e76e2974097d957d76dbbfa4a4"
+      },
+      "As-Ge-Se": {
+        "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_As-Ge-Se.csv",
+        "sha256": "7e4eed6aac20c5607c205b396300d1e4f29dc1d328a06b94a5a6bfd43cdab907"
+      },
+      "As-Se-Tl": {
+        "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_As-Se-Tl.csv",
+        "sha256": "7e6e179fc5abdc4e528604cc4bcda4264c0cdffe80fed7e859954dd70913507b"
+      },
+      "Ge-S-Se": {
+        "path": "candidate_formulation_screening_ntg/output/generated_candidate_snapshots/candidates_Ge-S-Se.csv",
+        "sha256": "68acd022b1be9e482dd4bbe485ad2a467bc5c10476d6e7692ab13878749c2ed7"
+      }
+    }
+  },
+  "composition_grouping_decimals": 3,
+  "counts": {
+    "domain_supported_candidates": 1257,
+    "family_pareto_points": 62,
+    "global_pareto_points": 41
+  },
+  "families": {
+    "As-Ge-S": [
+      "As",
+      "Ge",
+      "S"
+    ],
+    "As-Ge-Se": [
+      "As",
+      "Ge",
+      "Se"
+    ],
+    "As-Se-Tl": [
+      "As",
+      "Se",
+      "Tl"
+    ],
+    "Ge-S-Se": [
+      "Ge",
+      "S",
+      "Se"
+    ]
+  },
+  "family_counts": {
+    "As-Ge-S": {
+      "domain_supported_candidates": 160,
+      "family_pareto": 11,
+      "global_pareto": 4
+    },
+    "As-Ge-Se": {
+      "domain_supported_candidates": 302,
+      "family_pareto": 12,
+      "global_pareto": 12
+    },
+    "As-Se-Tl": {
+      "domain_supported_candidates": 216,
+      "family_pareto": 26,
+      "global_pareto": 24
+    },
+    "Ge-S-Se": {
+      "domain_supported_candidates": 579,
+      "family_pareto": 13,
+      "global_pareto": 1
+    }
+  },
+  "formal_runner": {
+    "path": "candidate_formulation_screening_ntg/run_strict_ternary_ntg.py",
+    "sha256": "1436b8f74859eeaec32cb808307d8f28f7945593282d6baaf9f89c0a5b0acee5"
+  },
+  "global_pareto_n_Tg_overlap": {
+    "annotation_scope": "n_and_Tg_train_and_test_only",
+    "applied_after_pareto_selection": true,
+    "composition_resolution": 0.001,
+    "exact_match_count": 3,
+    "no_exact_match_count": 38
+  },
+  "knn": {
+    "k": 5,
+    "threshold_percentile": 0.95,
+    "threshold_type": "empirical_training_distance_quantile"
+  },
+  "method": "strict_ternary_ntg_candidate_screening",
+  "n_Tg_dataset_sources": {
+    "RefractiveIndex": {
+      "test": {
+        "path": "data/processed/RefractiveIndex/test.csv",
+        "sha256": "bb90ccef96ab7373b83e0ecd7b592c663b5466b9f9f94c25c36032ae26cb7302"
+      },
+      "train": {
+        "path": "data/processed/RefractiveIndex/train.csv",
+        "sha256": "9a26b0b644a9ff413bc533bdd449cb660b50c09fbf0275a57ab58680d8963ba2"
+      }
+    },
+    "Tg": {
+      "test": {
+        "path": "data/processed/Tg/test.csv",
+        "sha256": "8f3eebb9dd37f0e5a920dcf0b31f73c6377198e1a8519959bf9b34c9066cc14e"
+      },
+      "train": {
+        "path": "data/processed/Tg/train.csv",
+        "sha256": "146214d6c7a84a98174b9b61e3b6ae822c2ba158464d7eab2f095f48fc7e56f0"
+      }
+    }
+  },
+  "objectives": {
+    "Tg": "maximize",
+    "n": "maximize"
+  },
+  "temporary_integration_audit": false,
+  "training_support": "binary_and_ternary_train_compositions_within_parent_family",
+  "units": {
+    "Tg": "K",
+    "n": "dimensionless"
+  }
+}
