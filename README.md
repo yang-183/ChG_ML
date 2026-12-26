@@ -17,7 +17,7 @@ source data are the SciGlass database records provided under `data/`.
   - `data/raw/`        — original per-property exports.
   - `data/processed/`  — final cleaned splits for each property
                           (`train.csv` / `test.csv`) and complete processed rows.
-  - `data/generalization_test/` — curated external comparison inputs before deduplication (`Tg.xlsx`, `Density.xlsx`, `RefractiveIndex.xlsx`). The companion metadata workbook `External_Comparison_Dataset.xlsx` is provided in the Supporting Information and is not read by the scripts.
+  - `data/generalization_test/` — curated external comparison inputs before deduplication (`Tg.xlsx`, `Density.xlsx`, `RefractiveIndex.xlsx`).
 - `data_analysis/`     — dataset statistics, t-SNE projection, and histogram
                           visualizations of the cleaned data.
 - `src/`               — preprocessing, XGBoost training, visualization, SHAP,
@@ -76,7 +76,6 @@ python generalization_test/generalization_test_nd.py
 
 The three property scripts read their inputs from the original relative paths under
 `data/generalization_test/` (`Tg.xlsx`, `Density.xlsx`, `RefractiveIndex.xlsx`).
-`External_Comparison_Dataset.xlsx` is provided in the Supporting Information and is not read by the scripts.
 
 Before normalization and prediction, each script now calls
 `deduplicate_by_composition`: elemental fractions are rounded to three decimals,
@@ -94,11 +93,11 @@ python candidate_formulation_screening_ntg/run_candidate_screening_ntg.py
 
 ## Manuscript figures
 
-The final multi-panel figures are assembled by dedicated scripts in `scripts/`;
+The script-generated manuscript figures are assembled by dedicated scripts in `scripts/`;
 each reads only relative paths inside this package and writes to `figures/`.
 `make_figure6_shap.py` also refreshes the per-property
-`outputs/<Prop>/plots/shap/elements/combined.jpg` panels (which are inputs to
-the Figure 1 thumbnail montage) before writing Figure 6. The assembly scripts
+`outputs/<Prop>/plots/shap/elements/combined.jpg` panels before writing Figure 6.
+The assembly scripts
 locate a bold Arial/DejaVu Sans font via platform-specific paths or the
 `WINDIR` environment variable so they run on Windows, macOS and Linux.
 
@@ -108,7 +107,6 @@ python scripts/make_figure5_model_performance.py        # Figure 5
 python scripts/make_figure6_shap.py                     # Figure 6
 python scripts/make_figure9_interaction_matrices.py     # Figure 9
 python scripts/make_figure10_external_comparison.py     # Figure 10
-python scripts/make_figure1_workflow.py                 # Figure 1 (uses Figures 5/6/10 thumbnails)
 ```
 
 Figure 9 is drawn from the two presence CSVs under
